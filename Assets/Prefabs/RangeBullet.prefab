@@ -50,7 +50,7 @@ MonoBehaviour:
   waitTime: 2
   scaleIncrease: 3
   damage: 2
-  speed: 10
+  speed: 15
   damageInterval: 1
   explosionPrefab: {fileID: 2989987791795518049, guid: eb08c7fb4f0eab24e88b154b7a04bdcb, type: 3}
 --- !u!212 &5469626249252200965
